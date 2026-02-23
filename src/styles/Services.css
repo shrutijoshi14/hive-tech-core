@@ -1,0 +1,262 @@
+/* ================================
+   GLOBAL
+================================ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #0e0e0e;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+/* ================================
+   SERVICES PAGE
+================================ */
+.services {
+  padding: 100px 80px;
+}
+
+.services h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 70px;
+  color:#4B3428;
+  letter-spacing: 1px;
+}
+.services p {
+  max-width: 720px;
+  margin: 0 auto 60px;
+  text-align: center;
+  color: #4B3428;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+/* ================================
+   SERVICE CARD
+================================ */
+.service-card {
+  background: linear-gradient(180deg, #1a1a1a, #121212);
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  box-shadow: 0 20px 40px rgba(245, 197, 66, 0.25);
+}
+
+.service-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.card-content h2 {
+  font-size: 20px;
+  color:#F5EFEA;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  color: #e0e0e0; 
+  font-size: 15px;
+}
+
+/* ================================
+   SERVICE DETAIL PAGE
+================================ */
+.detail {
+  padding: 80px;
+  min-height: 100vh;
+}
+
+.back {
+  background: none;
+  border: none;
+  color: #f5c542;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.detail-container {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+/* LEFT IMAGE */
+.detail-image img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* RIGHT CONTENT */
+.detail-content {
+  flex: 1;
+}
+
+.detail-content h1 {
+  font-size: 36px;
+  color:#4B3428;
+  margin-bottom: 8px;
+}
+
+.detail-content h3 {
+  color:#4B3428;
+}
+
+.detail-content h4 {
+  margin-top: 28px;
+  margin-bottom: 14px;
+  font-size: 18px;
+  color:#4B3428;
+}
+
+.detail-content ul {
+  padding-left: 18px;
+}
+
+.detail-content li {
+  color:#4B3428;
+}
+
+/* ================================
+   ADDONS
+================================ */
+.addon-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1a1a1a;
+  border: 1px solid #2f2f2f;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.addon-item:hover {
+  border-color: #f5c542;
+  background: #222;
+}
+
+.addon-item input {
+  accent-color: #f5c542;
+}
+
+/* ================================
+   TOTAL & CTA
+================================ */
+.total {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.contact-btn {
+  margin-top: 28px;
+  padding: 15px 42px;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  color: #0e0e0e;
+  background: linear-gradient(90deg, #f5c542, #e3b84f);
+  box-shadow: 0 0 18px rgba(245, 197, 66, 0.55);
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(245, 197, 66, 0.9);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .services {
+    padding: 70px 30px;
+  }
+
+  .detail {
+    padding: 60px 30px;
+  }
+
+  .detail-container {
+    flex-direction: column;
+  }
+
+  .detail-image img {
+    width: 100%;
+  }
+}
+
+
+.plan-block {
+  border: 2px solid #eee;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.plan-block h2{
+color: #000;
+}
+.plan-block {
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 20px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Desktop Hover */
+.plan-block:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transform: translateY(-4px);
+}
+
+/* Mobile Tap Effect */
+.plan-block:active {
+  transform: scale(0.98);
+}
+
+/* Selected Plan (Works Best on Mobile) */
+.plan-block.active {
+  border: 2px solid #007bff;
+  background: #f0f7ff;
+  box-shadow: 0 12px 30px rgba(0,123,255,0.15);
+  transform: translateY(-4px);
+}
+
+
+.plan-details {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+.billing-note p{
+color: #000;
+}

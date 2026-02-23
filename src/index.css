@@ -1,0 +1,10 @@
+@import "./styles/variables.css";
+@import "./styles/navbar.css";
+@import "./styles/animations.css";
+
+
+body {
+  margin: 0;
+  background: var(--cream);
+  font-family: system-ui, sans-serif;
+}

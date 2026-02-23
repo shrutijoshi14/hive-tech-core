@@ -1,0 +1,112 @@
+.work-page {
+  background: #111;
+  min-height: 100vh;
+  color: #eaeaf0;
+  font-family: "Inter", system-ui, sans-serif;
+  overflow-x: hidden; /* prevent horizontal scroll */
+  margin: 0;
+  padding: 0;
+}
+
+/* HERO */
+.work-hero {
+  padding: 120px 8% 70px;
+  text-align: center;
+}
+
+.work-hero h1 {
+  font-size: clamp(2.5rem, 5vw, 3.2rem);
+  margin-bottom: 14px;
+  background: linear-gradient(90deg, #f7c948, #ffd773);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.work-hero p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #b8bcc8;
+  line-height: 1.7;
+}
+
+/* GRID */
+.work-grid {
+  padding: 60px 8% 120px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+/* CARD */
+.work-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 215, 115, 0.06),
+    rgba(255, 215, 115, 0.015)
+  );
+  border: 1px solid rgba(255, 215, 115, 0.18);
+  border-radius: 22px;
+  padding: 34px 30px;
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* honey glow */
+.work-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 215, 115, 0.22),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.work-card:hover::before {
+  opacity: 1;
+}
+
+.work-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.45);
+  border-color: rgba(255, 215, 115, 0.45);
+}
+
+.work-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #ffd773;
+}
+
+.work-card span {
+  font-size: 0.9rem;
+  color: #c6c9d4;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.work-desc {
+  font-size: 0.95rem;
+  color: #ddd;
+  line-height: 1.5;
+}
+
+/* Remove white line between main and footer */
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .work-hero {
+    padding: 100px 5% 50px;
+  }
+  .work-grid {
+    gap: 24px;
+  }
+}
